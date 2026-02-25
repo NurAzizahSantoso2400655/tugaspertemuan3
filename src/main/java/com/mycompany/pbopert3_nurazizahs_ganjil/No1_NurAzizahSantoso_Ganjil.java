@@ -5,7 +5,7 @@
 package com.mycompany.pbopert3_nurazizahs_ganjil;
 
 /**
- *
+ * ASUS
  * @author ASUS
  */
 import java.util.Scanner;
